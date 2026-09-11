@@ -398,7 +398,7 @@ h3 {
 
   .container,
   .footer {
-    width: min(100% - 32px, var(--page-width));
+    width: min(100% - 48px, var(--page-width));
   }
 
   .container {
@@ -455,13 +455,23 @@ h3 {
   }
 
   .profile-section {
-    grid-template-columns: minmax(0, 1fr) 112px;
-    gap: 18px;
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .profile-left {
+    grid-row: 1;
+    justify-self: center;
+    padding-top: 0;
+  }
+
+  .profile-right {
+    grid-row: 2;
   }
 
   .profile-photo-container {
-    width: 112px;
-    border-radius: 12px;
+    width: 172px;
+    border-radius: 14px;
   }
 
   .content-section p,
@@ -482,12 +492,7 @@ h3 {
 }
 
 @media (max-width: 360px) {
-  .profile-section {
-    grid-template-columns: minmax(0, 1fr) 88px;
-    gap: 14px;
-  }
-
   .profile-photo-container {
-    width: 88px;
+    width: 156px;
   }
 }
