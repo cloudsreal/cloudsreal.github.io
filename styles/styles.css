@@ -108,9 +108,9 @@ body {
 
 .profile-section {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 240px;
+  grid-template-columns: minmax(0, 1fr) 220px;
   align-items: start;
-  gap: 86px;
+  gap: 56px;
 }
 
 .profile-right {
